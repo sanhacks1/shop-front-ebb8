@@ -1,3 +1,3 @@
 # Checkout
 
-Gift cards are applied before tax.
+Gift cards are applied after tax.
