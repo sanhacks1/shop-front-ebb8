@@ -1,6 +1,6 @@
 ---
 title: Linked Issue
-model: claude-haiku-4-5
+model: claude-sonnet-5-6
 input: full_diff
 maxBudgetPerRun: 0.40
 ---
